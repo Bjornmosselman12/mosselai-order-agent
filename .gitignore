@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.log
+server.pid
+.env
+.env.*
+.DS_Store

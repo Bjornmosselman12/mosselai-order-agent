@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mossel Hulp - Bakkerij de Vries</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Zijbalk -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <div class="logo">Mossel Hulp</div>
+                <p class="tagline">Voor Bakkerij de Vries</p>
+            </div>
+            
+            <nav class="nav-menu">
+                <button class="nav-item active" data-tab="tab-overview">
+                    🏠 Startpagina
+                </button>
+                <button class="nav-item" data-tab="tab-orders">
+                    📥 Bestellingen
+                </button>
+                <button class="nav-item" data-tab="tab-mapping">
+                    📖 Woordenboek
+                </button>
+            </nav>
+            
+            <!-- Pitch knop -->
+            <div style="padding: 1.5rem; margin-top: auto;">
+                <button id="btn-cinematic-demo" class="btn" style="width: 100%; background: #E2E8F0; color: #4A5568; font-size: 1rem;">Laat een voorbeeld zien</button>
+            </div>
+            
+            <div style="padding: 1.5rem; text-align: center; border-top: 2px solid var(--border-color);">
+                <span class="badge success" style="font-size: 1rem;">Systeem reageert sneller dan ooit...</span>
+            </div>
+        </aside>
+
+        <!-- Hoofdscherm -->
+        <main class="main-content">
+            
+            <!-- Tab 1: Startpagina -->
+            <section id="tab-overview" class="tab-pane active">
+                <header class="pane-header">
+                    <h2>Welkom!</h2>
+                    <p>Hier zie je direct wat het automatische systeem deze maand voor je heeft gedaan.</p>
+                </header>
+
+                <div class="two-col" style="margin-bottom: 2rem;">
+                    <div class="card stat-block">
+                        <div class="stat-value" id="roi-hours">0</div>
+                        <div class="stat-label">Uren administratie bespaard</div>
+                    </div>
+                    
+                    <div class="card stat-block">
+                        <div class="stat-value" id="roi-orders">0</div>
+                        <div class="stat-label">Mailtjes direct in SnelStart gezet</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Laatste bestellingen</h3>
+                    <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 1rem;">Dit ging helemaal vanzelf:</p>
+                    <ul id="recent-orders-list" class="friendly-list">
+                        <!-- Wordt ingevuld door JS -->
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Tab 2: Bestellingen -->
+            <section id="tab-orders" class="tab-pane">
+                <header class="pane-header">
+                    <h2>Binnengekomen Bestellingen</h2>
+                    <p>Controleer hier de mailtjes of Appjes die klanten hebben gestuurd, en wat wij er in the systeem van hebben gemaakt.</p>
+                </header>
+
+                <div id="orders-inbox" style="display: flex; flex-direction: column; gap: 2rem;">
+                    <!-- Placeholder template -->
+                    <div class="card" style="display: flex; gap: 3rem; flex-wrap: wrap;">
+                        <div style="flex: 1; min-width: 300px;">
+                            <span style="font-size: 1.1rem; color: var(--text-muted);">Mailtje van:</span>
+                            <h3 style="margin-bottom: 1rem;">Restaurant De Gouden Leeuw</h3>
+                            
+                            <div style="background: #F8FAFC; padding: 1.5rem; border-radius: 12px; font-size: 1.2rem; font-style: italic;">
+                                "Hoi, we verwachten donderdag een grote groep. Doe 50 extra croissantjes en 200 witte bolletjes."
+                            </div>
+                        </div>
+                        
+                        <div style="flex: 1; min-width: 300px;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                                <h3>Dit staat nu in jouw systeem:</h3>
+                                <span class="badge success">Gelukt!</span>
+                            </div>
+                            
+                            <ul class="friendly-list">
+                                <li><strong>50 stuks</strong><span>Croissant</span></li>
+                                <li><strong>200 stuks</strong><span>Wit Bolletje</span></li>
+                            </ul>
+                            
+                            <div style="margin-top: 1.5rem; text-align: right;">
+                                <a href="#" style="color: var(--primary-color); font-weight: 700; font-size: 1.1rem;">Open in SnelStart &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 3: Woordenboek -->
+            <section id="tab-mapping" class="tab-pane">
+                <header class="pane-header">
+                    <h2>Woordenboek</h2>
+                    <p>Soms noemen klanten een product anders dan de naam in de kassa. Leer het systeem hier die woorden aan.</p>
+                </header>
+
+                <div class="card" style="background: #FFF9F2; border-color: var(--secondary-color);">
+                    <h3>Nieuw woord aanleren</h3>
+                    <form id="mapping-form" style="display: flex; gap: 1rem; align-items: flex-end; flex-wrap: wrap;">
+                        <div style="flex: 1; min-width: 250px;">
+                            <label style="font-weight: 700; font-size: 1.1rem; display: block; margin-bottom: 0.5rem;">Wat typt de klant?</label>
+                            <input type="text" id="map-synonym" placeholder="Bijvoorbeeld: 'krokantjes'" required style="margin-bottom: 0;">
+                        </div>
+                        <div style="flex: 1; min-width: 250px;">
+                            <label style="font-weight: 700; font-size: 1.1rem; display: block; margin-bottom: 0.5rem;">Welk product uit de bakkerij is dit?</label>
+                            <select id="map-sku" required style="margin-bottom: 0;">
+                                <!-- Wordt ingevuld -->
+                            </select>
+                        </div>
+                        <button type="submit" class="btn primary-btn">Opslaan</button>
+                    </form>
+                    <div id="mapping-status" style="margin-top: 1rem; font-weight: 700; font-size: 1.1rem;"></div>
+                </div>
+
+                <div class="card">
+                    <h3>Wat we al weten:</h3>
+                    <ul id="mapping-list" class="friendly-list">
+                        <!-- Wordt ingevuld -->
+                    </ul>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

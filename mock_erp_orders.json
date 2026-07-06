@@ -1,0 +1,97 @@
+[
+    {
+        "order_id": "ORD-BCF6F304",
+        "klant_id": "8829",
+        "leverdatum": "2026-04-22",
+        "items": [
+            {
+                "sku": "BROOD-01",
+                "naam": "Vers Brood",
+                "aantal": 50,
+                "stukprijs": 1.5,
+                "totaalprijs": 75.0
+            },
+            {
+                "sku": "CROIS-05",
+                "naam": "Croissant",
+                "aantal": 20,
+                "stukprijs": 0.8,
+                "totaalprijs": 16.0
+            }
+        ],
+        "totaal_order_bedrag": 91.0,
+        "status": "Aangemaakt in ERP"
+    },
+    {
+        "order_id": "ORD-063A5C48",
+        "klant_id": "KLANT-DEMO",
+        "leverdatum": "2026-04-21",
+        "items": [
+            {
+                "sku": "SKU-992",
+                "naam": "Wit Bolletje",
+                "aantal": 23,
+                "stukprijs": 0.5,
+                "totaalprijs": 11.5
+            }
+        ],
+        "totaal_order_bedrag": 11.5,
+        "status": "Aangemaakt in ERP"
+    },
+    {
+        "order_id": "ORD-C4541CDC",
+        "klant_id": "KLANT-DEMO",
+        "leverdatum": "2026-04-21",
+        "items": [],
+        "totaal_order_bedrag": 0.0,
+        "status": "Aangemaakt in ERP"
+    },
+    {
+        "order_id": "ORD-003DD5F2",
+        "klant_id": "KLANT-DEMO",
+        "leverdatum": "2026-04-21",
+        "items": [
+            {
+                "sku": "SKU-992",
+                "naam": "Wit Bolletje",
+                "aantal": 100,
+                "stukprijs": 0.5,
+                "totaalprijs": 50.0
+            }
+        ],
+        "totaal_order_bedrag": 50.0,
+        "status": "Aangemaakt in ERP"
+    },
+    {
+        "order_id": "ORD-145E0CE0",
+        "klant_id": "KLANT-DEMO",
+        "leverdatum": "2026-04-21",
+        "items": [
+            {
+                "sku": "SKU-992",
+                "naam": "Wit Bolletje",
+                "aantal": 100,
+                "stukprijs": 0.5,
+                "totaalprijs": 50.0
+            }
+        ],
+        "totaal_order_bedrag": 50.0,
+        "status": "Aangemaakt in ERP"
+    },
+    {
+        "order_id": "ORD-30797B7D",
+        "klant_id": "KLANT-DEMO",
+        "leverdatum": "2026-04-21",
+        "items": [
+            {
+                "sku": "SKU-992",
+                "naam": "Wit Bolletje",
+                "aantal": 100,
+                "stukprijs": 0.5,
+                "totaalprijs": 50.0
+            }
+        ],
+        "totaal_order_bedrag": 50.0,
+        "status": "Aangemaakt in ERP"
+    }
+]
